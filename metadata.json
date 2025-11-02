@@ -1,0 +1,7 @@
+{
+  "name": "DealHunter - Hyperlocal Deals Platform",
+  "description": "DealHunter is a hyperlocal, real-time deals platform connecting savvy shoppers with local businesses. It focuses exclusively on helping users discover and redeem money-saving offers from nearby businesses based on their current location.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
